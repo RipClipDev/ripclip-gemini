@@ -23,7 +23,7 @@ Then ask Gemini to use RipClip, for example "turn my latest Twitch stream into s
 - [Clip a stream from its link](https://ripclip.org/clip-stream-from-link)
 - [Can ChatGPT edit video?](https://ripclip.org/can-chatgpt-edit-video) (the same works in Gemini through this extension)
 - [Clip for a clipping campaign with AI](https://ripclip.org/clip-for-campaign-with-ai)
-- [A !clip command for Twitch and Kick chat](https://ripclip.org/twitch-kick-clip-command)
+- [A !clip command for Twitch and Kick chat](https://ripclip.org/twitch-kick-clip-command), and how it compares with a [Kick clip bot](https://ripclip.org/kick-clip-bot) or [Nightbot and StreamElements](https://ripclip.org/nightbot-clip-command)
 - [Post clips to TikTok, Shorts and Reels](https://ripclip.org/post-clips-to-tiktok-shorts-reels)
 - [Track video views across platforms](https://ripclip.org/track-video-views-across-platforms)
 - [Tools for clipping agencies](https://ripclip.org/clipping-agency-tools)
