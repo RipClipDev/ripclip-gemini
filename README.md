@@ -19,6 +19,7 @@ Then ask Gemini to use RipClip, for example "turn my latest Twitch stream into s
 
 ## Guides
 
+- [RipClip's MCP server: all 69 tools and how it compares](https://ripclip.org/mcp)
 - [Clip a stream from its link](https://ripclip.org/clip-stream-from-link)
 - [Can ChatGPT edit video?](https://ripclip.org/can-chatgpt-edit-video) (the same works in Gemini through this extension)
 - [Clip for a clipping campaign with AI](https://ripclip.org/clip-for-campaign-with-ai)
