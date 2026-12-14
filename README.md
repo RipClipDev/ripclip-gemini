@@ -17,6 +17,17 @@ Then ask Gemini to use RipClip, for example "turn my latest Twitch stream into s
 - `skills/`: clip videos, edit clips, looks and templates, post clips, track posts.
 - `commands/ripclip/`: typed shortcuts such as `/ripclip:clip-my-stream`, `/ripclip:edit-my-clip`, `/ripclip:plan-my-week` and `/ripclip:how-are-my-posts-doing`.
 
+## Guides
+
+- [Clip a stream from its link](https://ripclip.org/clip-stream-from-link)
+- [Can ChatGPT edit video?](https://ripclip.org/can-chatgpt-edit-video) (the same works in Gemini through this extension)
+- [Clip for a clipping campaign with AI](https://ripclip.org/clip-for-campaign-with-ai)
+- [A !clip command for Twitch and Kick chat](https://ripclip.org/twitch-kick-clip-command)
+- [Post clips to TikTok, Shorts and Reels](https://ripclip.org/post-clips-to-tiktok-shorts-reels)
+- [Track video views across platforms](https://ripclip.org/track-video-views-across-platforms)
+- [Tools for clipping agencies](https://ripclip.org/clipping-agency-tools)
+- [Whop clipping guide](https://ripclip.org/whop-clipping-guide)
+
 ## Data handling
 
 The extension talks to one place: RipClip's server at `https://ripclip.org/mcp/`, over a sign-in you approve (OAuth). It contains no programs and no other network destinations. RipClip saves drafts only and never publishes a post by itself. Work that uses Horizon Units is quoted first and runs only after you approve it.
